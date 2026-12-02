@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blogs — Leonard Panging</title>
+  <meta name="description" content="Blogs by Leonard Panging, Unreal Engine Game Developer." />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <style>
+    /* One blog per row (Medium-style list) */
+    .blog-list {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem 4rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    /* Reuses .project-card look, overrides layout to horizontal */
+    .blog-card {
+      display: flex;
+      flex-direction: row;
+      align-items: stretch;
+      overflow: hidden;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .blog-card-text {
+      flex: 0 0 70%;
+      max-width: 70%;
+      padding: 1.5rem 1.75rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: .75rem;
+      box-sizing: border-box;
+    }
+
+    .blog-card-text h3 {
+      margin: 0;
+      font-size: 1.35rem;
+      line-height: 1.3;
+    }
+
+    .blog-card-desc {
+      margin: 0;
+      font-size: .95rem;
+      line-height: 1.6;
+      opacity: .75;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .blog-card-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: .4rem .75rem;
+      margin-top: .25rem;
+      font-size: .8rem;
+      opacity: .85;
+    }
+
+    .blog-card-meta .blog-date { opacity: .65; }
+
+    .blog-card-img {
+      flex: 0 0 30%;
+      max-width: 30%;
+      min-height: 180px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      border-left: 1px solid var(--border);
+      font-size: 2.5rem;
+      overflow: hidden;
+    }
+
+    .blog-card-img img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* Stack on small screens: image on top, text below */
+    @media (max-width: 640px) {
+      .blog-card { flex-direction: column-reverse; }
+      .blog-card-text,
+      .blog-card-img { flex: none; max-width: 100%; width: 100%; }
+      .blog-card-img { min-height: 160px; border-left: none; border-bottom: 1px solid var(--border); }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a class="nav-logo" href="index.html">Leonard Panging<span>.</span></a>
+    <button class="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html">Projects</a></li>
+      <li><a href="blogs.html" class="active">Blogs</a></li>
+      <li><a href="resume.html">Resume</a></li>
+    </ul>
+  </nav>
+
+  <header class="page-hero">
+    <h1>Blogs</h1>
+    <p>Notes on Unreal Engine, game systems, and things I'm learning along the way.</p>
+  </header>
+
+  <div class="blog-list">
+
+    <!-- Blog Card (placeholder) -->
+    <a href="blogs/placeholder-blog.html" class="project-card blog-card fade-up">
+      <div class="blog-card-text">
+        <h3>Placeholder Blog Title</h3>
+        <p class="blog-card-desc">
+          A short summary of the blog post goes here — a sentence or two about what the reader will learn, kept brief like a Medium story preview.
+        </p>
+        <div class="blog-card-meta">
+          <span class="blog-date">Dec 2, 2026</span>
+          <span class="project-tag">Unreal Engine</span>
+        </div>
+      </div>
+      <div class="blog-card-img">
+        <img
+          src="assets/images/blog-placeholder.jpg"
+          alt="Placeholder Blog"
+          onerror="this.style.display='none'"
+        />
+        <span>✍️</span>
+      </div>
+    </a>
+
+  </div>
+
+  <footer>
+    <p>© 2025 Leonard Panging</p>
+    <div class="footer-socials">
+      <a href="https://www.linkedin.com/in/leonard-panging-a372b2229" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="http://www.youtube.com/@LeonardPanging" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://github.com/MrBushidooo" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://x.com/leo_fbx" target="_blank" rel="noopener">X</a>
+      <a href="https://www.instagram.com/leonart._/" target="_blank" rel="noopener">Instagram</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
